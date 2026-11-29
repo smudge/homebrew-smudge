@@ -1,5 +1,5 @@
 class Nightlight < Formula
-  desc "A CLI for configuring 'Night Shift' on macOS & Linux 🌕🌖🌗🌘"
+  desc "A CLI for configuring 'Night Shift' on macOS & Linux 🌕🌖🌗🌘🌑"
   homepage "https://github.com/smudge/nightlight"
   license "MIT"
 
